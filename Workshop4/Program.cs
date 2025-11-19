@@ -13,9 +13,9 @@ namespace CSharpTasks
             Student student2 = new Student();
 
             // Assign instance fields
-            student1.Name = "Abishekh";
-            student1.Age = 23;
-            student1.Email = "abishekh@example.com";
+            student1.Name = "Nikhil Udas";
+            student1.Age = 21;
+            student1.Email = "nikhil@example.com";
 
             student2.Name = "Himanshu";
             student2.Age = 20;
@@ -120,20 +120,23 @@ Task 7: Research Activity
 
 Part 1: Constructors in Software Development
 --------------------------------------------------
-In my research, I learned that constructors are special methods in a class that are automatically called when an object is created. 
-They help in initializing objects properly, making sure all required fields have correct values. 
-This improves code reliability because uninitialized objects can cause runtime errors. 
-Constructors also improve maintainability because all initialization logic is centralized in one place.
+From my research, I found that constructors are special functions inside a class 
+that run automatically when an object is created. Their main purpose is to set up 
+the object correctly by giving initial values to its fields. This makes programs 
+more reliable because it avoids problems caused by using objects that are not 
+properly initialized. It also makes the code easier to maintain since all the setup 
+work is handled in one place.
 
-Real-world use cases:
-1. Bank Account Management System:
-   A constructor can initialize account number, account holder details, and initial balance when a new account object is created.
+Real-world examples:
 
-2. E-Commerce Application - Product Object:
-   A Product object can use a constructor to set product name, price, and stock quantity, preventing incomplete products.
+1. Bank Account System:
+   A constructor can set up details like account number, account holder information, and starting balance as soon as a new account object is created.
 
-3. Smart Home Devices - Device Setup:
-   A smart thermostat object can use a constructor to set default temperature, device ID, and connection status.
+2. E-Commerce Product Object:
+   A Product class can use a constructor to assign the product name, price, and stock level, ensuring no product is created with missing information.
+
+3. Smart Home Devices:
+   For devices like a smart thermostat, a constructor can initialize the device ID, default temperature, and connection status during object creation.
 
 Resources:
   Microsoft : https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/constructors
@@ -142,20 +145,24 @@ Resources:
 
 Part 2: OOP Principle - Encapsulation
 --------------------------------------------------
-Encapsulation is about hiding the internal details of a class and exposing only what is necessary via public methods or properties. 
-It protects the internal state of objects and improves code security and maintainability.
+Encapsulation means keeping the inner workings of a class hidden while allowing access only through
+public methods or properties. This helps protect an object’s data and makes the code more secure and
+easier to maintain.
 
 Classes and Objects:
-- A class is a blueprint for creating objects and defines properties, methods, and behaviors.
-- An object is an instance of a class with its own data and functionality.
-Example: Car class defines properties of a car; myCar object has specific values like color and model.
 
-Examples of Encapsulation in practice:
-1. Bank Account System:
-   Account balance is private. Public methods Deposit() and Withdraw() control access to balance, preventing unsafe modifications.
+A class acts as a template that defines attributes, functions, and behaviors.
+
+An object is created from a class and contains its own set of data and actions.
+Example: A Car class describes general car features, while a myCar object stores actual values like model and color.
+
+Examples of Encapsulation:
+
+1.Bank Account System:
+   The account balance is kept private, and only the Deposit() and Withdraw() methods can change it. This ensures the balance cannot be modified in unsafe ways.
 
 2. Student Management System:
-   Student grades are private. Public methods like UpdateGrade() or GetGrade() allow controlled access to data.
+   Student grades are stored privately. Methods like UpdateGrade() and GetGrade() provide safe and controlled access to the grade information.
 
 Resources:
   Microsoft : https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop
